@@ -26,3 +26,13 @@ OVERPASS_MIRRORS = [
     "https://overpass.kumi.systems/api/interpreter",
     "https://overpass.private.coffee/api/interpreter",
 ]
+
+# Milestones 2-4
+GDB = PROCESSED / "mukuru_geodatabase.gpkg"        # M2 structured geodatabase
+RASTER_DIR = PROCESSED / "rasters"                  # M3 integrated rasters
+CLEAN_GDB = PROCESSED / "mukuru_clean.gpkg"         # M4 clean database
+METADATA = ROOT / "metadata"
+REPORTS = ROOT / "docs" / "reports"
+S2_RES_M = 10
+REACH_LENGTH_M = 100
+SNAP_TOL_M = 1.0
